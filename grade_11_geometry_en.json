@@ -1,0 +1,381 @@
+{
+ "lang": "en",
+ "subjects": [
+  {
+   "category": "exact",
+   "name": "Geometry",
+   "topics": [
+    {
+     "grade": 11,
+     "name": "Coordinates and Vectors in Space",
+     "questions": [
+      {
+       "q": "Which formula gives the distance between points A(x₁; y₁; z₁) and B(x₂; y₂; z₂) in space?",
+       "options": [
+        "√((x₂−x₁)² + (y₂−y₁)² + (z₂−z₁)²)",
+        "√((x₂−x₁)² + (y₂−y₁)²)",
+        "|x₂−x₁| + |y₂−y₁| + |z₂−z₁|",
+        "(x₂−x₁)² + (y₂−y₁)² + (z₂−z₁)²"
+       ],
+       "answer": 0,
+       "explanation": "The distance between points in space equals the square root of the sum of the squared differences of the corresponding coordinates.",
+       "difficulty": 1
+      },
+      {
+       "q": "What is the dot product of vectors a⃗(1; 2; 2) and b⃗(2; −1; 0)?",
+       "options": [
+        "0",
+        "2",
+        "4",
+        "−2"
+       ],
+       "answer": 0,
+       "explanation": "a⃗·b⃗ = 1·2 + 2·(−1) + 2·0 = 2 − 2 + 0 = 0. The vectors are perpendicular.",
+       "difficulty": 2
+      },
+      {
+       "q": "What are the coordinates of the midpoint of segment AB if A(1; 3; 5) and B(3; −1; 1)?",
+       "options": [
+        "(2; 1; 3)",
+        "(4; 2; 6)",
+        "(1; −2; −2)",
+        "(2; 2; 3)"
+       ],
+       "answer": 0,
+       "explanation": "The midpoint coordinates are the arithmetic means of the corresponding coordinates: ((1+3)/2; (3−1)/2; (5+1)/2) = (2; 1; 3).",
+       "difficulty": 1
+      },
+      {
+       "q": "Under what condition are vectors a⃗(x₁; y₁; z₁) and b⃗(x₂; y₂; z₂) collinear?",
+       "options": [
+        "x₁x₂ + y₁y₂ + z₁z₂ = 0",
+        "x₁/x₂ = y₁/y₂ = z₁/z₂",
+        "x₁ + x₂ = y₁ + y₂ = z₁ + z₂",
+        "x₁² + y₁² + z₁² = x₂² + y₂² + z₂²"
+       ],
+       "answer": 1,
+       "explanation": "Vectors are collinear if their corresponding coordinates are proportional (provided the denominators are not zero).",
+       "difficulty": 2
+      }
+     ],
+     "cards": [
+      {
+       "front": "Key concept: Distance between points in space",
+       "back": 0
+      },
+      {
+       "front": "Check yourself: What is the dot product of a⃗(1; 2; 2) and b⃗(2; −1; 0)?",
+       "back": 0
+      },
+      {
+       "front": "Extra task: find the length of vector a⃗(3; 4; 12)",
+       "back": "|a⃗| = √(3² + 4² + 12²) = √(9 + 16 + 144) = √169 = 13."
+      }
+     ],
+     "materials": [
+      {
+       "title": "Coordinates and Vectors in Space: Grade 11 materials",
+       "text": "Rectangular coordinate system in space, coordinates of a point and a vector, operations on vectors, dot product, angle between vectors, equation of a plane."
+      }
+     ]
+    },
+    {
+     "grade": 11,
+     "name": "Polyhedra",
+     "questions": [
+      {
+       "q": "How many faces does a regular tetrahedron have?",
+       "options": [
+        "3",
+        "4",
+        "6",
+        "8"
+       ],
+       "answer": 1,
+       "explanation": "A regular tetrahedron consists of four equilateral triangles, so it has 4 faces.",
+       "difficulty": 1
+      },
+      {
+       "q": "What shape is a lateral face of a regular quadrangular pyramid?",
+       "options": [
+        "Square",
+        "Rectangle",
+        "Isosceles triangle",
+        "Trapezoid"
+       ],
+       "answer": 2,
+       "explanation": "The lateral faces of a regular pyramid are congruent isosceles triangles.",
+       "difficulty": 1
+      },
+      {
+       "q": "How many edges does a rectangular parallelepiped have?",
+       "options": [
+        "6",
+        "8",
+        "12",
+        "24"
+       ],
+       "answer": 2,
+       "explanation": "A rectangular parallelepiped has 6 faces, 8 vertices, and 12 edges.",
+       "difficulty": 1
+      },
+      {
+       "q": "Which property holds for every convex polyhedron by Euler's formula?",
+       "options": [
+        "V − E + F = 2",
+        "V + E + F = 2",
+        "V − E + F = 0",
+        "V + E − F = 2"
+       ],
+       "answer": 0,
+       "explanation": "Euler's formula: the number of vertices minus the number of edges plus the number of faces equals 2 (V − E + F = 2).",
+       "difficulty": 2
+      }
+     ],
+     "cards": [
+      {
+       "front": "Key concept: Euler's formula for polyhedra",
+       "back": 0
+      },
+      {
+       "front": "Check yourself: How many edges does a rectangular parallelepiped have?",
+       "back": 2
+      },
+      {
+       "front": "Extra task: verify Euler's formula for a cube",
+       "back": "Cube: V = 8, E = 12, F = 6; 8 − 12 + 6 = 2."
+      }
+     ],
+     "materials": [
+      {
+       "title": "Polyhedra: Grade 11 materials",
+       "text": "Prism, parallelepiped, pyramid, regular polyhedra, their elements, cross-sections, and Euler's formula."
+      }
+     ]
+    },
+    {
+     "grade": 11,
+     "name": "Solids of Revolution",
+     "questions": [
+      {
+       "q": "What solid is formed by rotating a rectangle about one of its sides?",
+       "options": [
+        "Cone",
+        "Cylinder",
+        "Sphere",
+        "Frustum"
+       ],
+       "answer": 1,
+       "explanation": "Rotating a rectangle about one of its sides forms a right circular cylinder.",
+       "difficulty": 1
+      },
+      {
+       "q": "What solid is formed by rotating a right triangle about one of its legs?",
+       "options": [
+        "Cylinder",
+        "Cone",
+        "Sphere",
+        "Pyramid"
+       ],
+       "answer": 1,
+       "explanation": "Rotating a right triangle about a leg forms a right circular cone.",
+       "difficulty": 1
+      },
+      {
+       "q": "What is the cross-section of a sphere by a plane passing through its center called?",
+       "options": [
+        "Small circle",
+        "Great circle",
+        "Diameter",
+        "Chord"
+       ],
+       "answer": 1,
+       "explanation": "The cross-section of a sphere by a plane through the center is a great circle; its radius equals the radius of the sphere.",
+       "difficulty": 1
+      },
+      {
+       "q": "What is the axial cross-section of a right circular cylinder?",
+       "options": [
+        "Circle",
+        "Ellipse",
+        "Rectangle",
+        "Trapezoid"
+       ],
+       "answer": 2,
+       "explanation": "The axial cross-section of a cylinder is a rectangle whose sides equal the diameter of the base and the height of the cylinder.",
+       "difficulty": 2
+      }
+     ],
+     "cards": [
+      {
+       "front": "Key concept: Solids of revolution",
+       "back": 1
+      },
+      {
+       "front": "Check yourself: What is the cross-section of a sphere by a plane through its center called?",
+       "back": 1
+      },
+      {
+       "front": "Extra task: what is formed by rotating a semicircle about its diameter?",
+       "back": "A sphere."
+      }
+     ],
+     "materials": [
+      {
+       "title": "Solids of Revolution: Grade 11 materials",
+       "text": "Cylinder, cone, sphere and ball: elements, cross-sections, nets, and relative position with a plane."
+      }
+     ]
+    },
+    {
+     "grade": 11,
+     "name": "Volumes and Surface Areas of Geometric Solids",
+     "questions": [
+      {
+       "q": "Which formula gives the volume of a rectangular parallelepiped with dimensions a, b, c?",
+       "options": [
+        "V = abc",
+        "V = 2(ab + bc + ac)",
+        "V = (abc)/3",
+        "V = a + b + c"
+       ],
+       "answer": 0,
+       "explanation": "The volume of a rectangular parallelepiped equals the product of its three dimensions: V = abc.",
+       "difficulty": 1
+      },
+      {
+       "q": "What is the volume of a sphere of radius R?",
+       "options": [
+        "4πR²",
+        "(4/3)πR³",
+        "πR²h",
+        "(1/3)πR²h"
+       ],
+       "answer": 1,
+       "explanation": "The volume of a sphere is given by V = (4/3)πR³.",
+       "difficulty": 2
+      },
+      {
+       "q": "What is the lateral surface area of a cylinder with base radius R and height h?",
+       "options": [
+        "2πRh",
+        "πR²h",
+        "2πR(R + h)",
+        "πRh"
+       ],
+       "answer": 0,
+       "explanation": "The lateral surface of a cylinder is a rectangle with sides 2πR and h, so S_lateral = 2πRh.",
+       "difficulty": 2
+      },
+      {
+       "q": "Which formula gives the volume of a pyramid with base area S and height h?",
+       "options": [
+        "V = Sh",
+        "V = (1/2)Sh",
+        "V = (1/3)Sh",
+        "V = 3Sh"
+       ],
+       "answer": 2,
+       "explanation": "The volume of a pyramid equals one third of the product of the base area and the height: V = (1/3)Sh.",
+       "difficulty": 1
+      }
+     ],
+     "cards": [
+      {
+       "front": "Key concept: Volume of a sphere",
+       "back": 1
+      },
+      {
+       "front": "Check yourself: What is the lateral surface area of a cylinder?",
+       "back": 0
+      },
+      {
+       "front": "Extra task: find the volume of a cube with edge 4 cm",
+       "back": "V = a³ = 4³ = 64 cm³."
+      }
+     ],
+     "materials": [
+      {
+       "title": "Volumes and Surface Areas: Grade 11 materials",
+       "text": "Formulas for volumes and surface areas of prisms, pyramids, cylinders, cones, and spheres; applications in problems."
+      }
+     ]
+    },
+    {
+     "grade": 11,
+     "name": "Review and Systematization of Knowledge (Revision of Stereometry and Planimetry)",
+     "questions": [
+      {
+       "q": "What is the sum of the interior angles of a convex n-gon?",
+       "options": [
+        "(n − 2)·180°",
+        "n·180°",
+        "(n − 1)·180°",
+        "360°"
+       ],
+       "answer": 0,
+       "explanation": "The sum of the interior angles of a convex n-gon is (n − 2)·180°.",
+       "difficulty": 1
+      },
+      {
+       "q": "How are two planes positioned if they share a common point and do not coincide?",
+       "options": [
+        "Parallel",
+        "Intersect along a line",
+        "Skew",
+        "Coincide"
+       ],
+       "answer": 1,
+       "explanation": "If two distinct planes share a common point, they intersect along a line.",
+       "difficulty": 1
+      },
+      {
+       "q": "What is the area of a triangle with sides 6 cm and 8 cm and an angle of 30° between them?",
+       "options": [
+        "12 cm²",
+        "24 cm²",
+        "48 cm²",
+        "6 cm²"
+       ],
+       "answer": 0,
+       "explanation": "S = (1/2)·a·b·sin γ = (1/2)·6·8·sin 30° = 24·0.5 = 12 cm².",
+       "difficulty": 2
+      },
+      {
+       "q": "Which line is called perpendicular to a plane?",
+       "options": [
+        "A line that intersects the plane",
+        "A line perpendicular to some line in the plane",
+        "A line perpendicular to any line of this plane passing through the point of intersection",
+        "A line parallel to the plane"
+       ],
+       "answer": 2,
+       "explanation": "A line is perpendicular to a plane if it is perpendicular to any line of this plane passing through the point of intersection of the line and the plane.",
+       "difficulty": 2
+      }
+     ],
+     "cards": [
+      {
+       "front": "Key concept: Perpendicularity of a line and a plane",
+       "back": 2
+      },
+      {
+       "front": "Check yourself: What is the sum of the interior angles of a convex n-gon?",
+       "back": 0
+      },
+      {
+       "front": "Extra task: find the area of a triangle with sides 6 and 8 cm and an angle of 30°",
+       "back": "S = (1/2)·6·8·sin 30° = 12 cm²."
+      }
+     ],
+     "materials": [
+      {
+       "title": "Final Review: Grade 11 materials",
+       "text": "Systematization of knowledge in planimetry and stereometry: polygons, polyhedra, solids of revolution, relative position of lines and planes, volumes and surface areas."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

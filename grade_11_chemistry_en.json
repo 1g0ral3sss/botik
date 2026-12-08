@@ -1,0 +1,529 @@
+{
+ "lang": "en",
+ "subjects": [
+  {
+   "category": "natural",
+   "name": "Chemistry",
+   "topics": [
+    {
+     "grade": 11,
+     "name": "The Periodic Law and the Periodic Table of Chemical Elements (Review)",
+     "questions": [
+      {
+       "q": "Who formulated the periodic law of chemical elements?",
+       "options": [
+        "Dmitri Mendeleev",
+        "Antoine Lavoisier",
+        "John Dalton",
+        "Amedeo Avogadro"
+       ],
+       "answer": 0,
+       "explanation": "The periodic law was formulated by Dmitri Mendeleev in 1869.",
+       "difficulty": 1
+      },
+      {
+       "q": "How do metallic properties of elements change across a period from left to right?",
+       "options": [
+        "They weaken",
+        "They strengthen",
+        "They do not change",
+        "They first strengthen, then weaken"
+       ],
+       "answer": 0,
+       "explanation": "Across a period from left to right, the nuclear charge and electronegativity increase, so metallic properties weaken and non-metallic properties strengthen.",
+       "difficulty": 2
+      },
+      {
+       "q": "In which group of the periodic table are the alkali metals located?",
+       "options": [
+        "Group I (main subgroup)",
+        "Group II (main subgroup)",
+        "Group VII (main subgroup)",
+        "Group VIII"
+       ],
+       "answer": 0,
+       "explanation": "Alkali metals (Li, Na, K, Rb, Cs, Fr) belong to Group I, main subgroup.",
+       "difficulty": 1
+      },
+      {
+       "q": "What is electronegativity?",
+       "options": [
+        "The ability of an atom to attract electrons to itself in a chemical bond",
+        "The number of energy levels in an atom",
+        "The number of protons in the nucleus",
+        "The radius of an atom"
+       ],
+       "answer": 0,
+       "explanation": "Electronegativity is the ability of an atom to attract electron density to itself in a chemical bond.",
+       "difficulty": 1
+      }
+     ],
+     "cards": [
+      {
+       "front": "Key concept: Mendeleev's periodic law",
+       "back": 0
+      },
+      {
+       "front": "Check yourself: How do metallic properties change across a period from left to right?",
+       "back": 0
+      },
+      {
+       "front": "Extra task: to which group do alkali metals belong?",
+       "back": "Group I, main subgroup."
+      }
+     ],
+     "materials": [
+      {
+       "title": "The Periodic Law and the Periodic Table: Grade 11 materials",
+       "text": "Structure of the periodic table, changes in element properties across periods and groups, electronegativity, atomic radius."
+      }
+     ]
+    },
+    {
+     "grade": 11,
+     "name": "Chemical Bonding and the Structure of Matter (Review)",
+     "questions": [
+      {
+       "q": "What type of bond forms between atoms with different electronegativities?",
+       "options": [
+        "Polar covalent",
+        "Nonpolar covalent",
+        "Ionic",
+        "Metallic"
+       ],
+       "answer": 0,
+       "explanation": "A polar covalent bond forms between atoms with different electronegativities but not too large a difference (e.g., H–Cl).",
+       "difficulty": 2
+      },
+      {
+       "q": "What type of bond is characteristic of the substance NaCl?",
+       "options": [
+        "Ionic",
+        "Nonpolar covalent",
+        "Metallic",
+        "Hydrogen"
+       ],
+       "answer": 0,
+       "explanation": "Sodium chloride is composed of Na⁺ cations and Cl⁻ anions, so the bond is ionic.",
+       "difficulty": 1
+      },
+      {
+       "q": "What is a hydrogen bond?",
+       "options": [
+        "An interaction between a hydrogen atom bonded to an electronegative atom and another electronegative atom",
+        "A bond between two hydrogen atoms",
+        "A bond between ions in a crystal",
+        "A bond between water molecules and ions"
+       ],
+       "answer": 0,
+       "explanation": "A hydrogen bond arises between an H atom bonded to N, O, or F and another electronegative atom.",
+       "difficulty": 2
+      },
+      {
+       "q": "What crystal lattice is characteristic of diamond?",
+       "options": [
+        "Atomic",
+        "Ionic",
+        "Molecular",
+        "Metallic"
+       ],
+       "answer": 0,
+       "explanation": "Diamond has an atomic crystal lattice; each carbon atom is bonded to four others by covalent bonds.",
+       "difficulty": 1
+      }
+     ],
+     "cards": [
+      {
+       "front": "Key concept: Types of chemical bonding",
+       "back": 0
+      },
+      {
+       "front": "Check yourself: What type of bond is characteristic of NaCl?",
+       "back": 0
+      },
+      {
+       "front": "Extra task: what crystal lattice does diamond have?",
+       "back": "Atomic."
+      }
+     ],
+     "materials": [
+      {
+       "title": "Chemical Bonding and the Structure of Matter: Grade 11 materials",
+       "text": "Covalent, ionic, metallic, and hydrogen bonds, crystal lattices, dependence of substance properties on structure."
+      }
+     ]
+    },
+    {
+     "grade": 11,
+     "name": "Chemical Reactions and the Patterns of Their Course",
+     "questions": [
+      {
+       "q": "What is a sign of a chemical reaction?",
+       "options": [
+        "The formation of new substances",
+        "A change in the state of aggregation",
+        "The dissolution of a substance",
+        "A change in temperature without the formation of new substances"
+       ],
+       "answer": 0,
+       "explanation": "A chemical reaction is the transformation of some substances into others, so the main sign is the formation of new substances.",
+       "difficulty": 1
+      },
+      {
+       "q": "How does the equilibrium of the reaction N₂ + 3H₂ ⇄ 2NH₃ (ΔH < 0) shift when the pressure is increased?",
+       "options": [
+        "To the right",
+        "To the left",
+        "It does not change",
+        "First to the right, then to the left"
+       ],
+       "answer": 0,
+       "explanation": "According to Le Chatelier's principle, increasing pressure shifts the equilibrium toward the smaller gas volume, i.e., to the right (2 volumes of NH₃ versus 4 volumes of reactants).",
+       "difficulty": 2
+      },
+      {
+       "q": "What is a catalyst?",
+       "options": [
+        "A substance that speeds up a reaction but is not consumed itself",
+        "A substance that slows down a reaction",
+        "A substance that is part of the products",
+        "A substance that changes the heat effect of a reaction"
+       ],
+       "answer": 0,
+       "explanation": "A catalyst speeds up a chemical reaction by lowering the activation energy and is not consumed in the process.",
+       "difficulty": 1
+      },
+      {
+       "q": "What is a reversible reaction?",
+       "options": [
+        "A reaction that proceeds simultaneously in the forward and reverse directions",
+        "A reaction that proceeds only in one direction",
+        "A reaction accompanied by the release of heat",
+        "A reaction that proceeds with the participation of a catalyst"
+       ],
+       "answer": 0,
+       "explanation": "A reversible reaction proceeds simultaneously in the forward and reverse directions, leading to chemical equilibrium.",
+       "difficulty": 1
+      }
+     ],
+     "cards": [
+      {
+       "front": "Key concept: Le Chatelier's principle",
+       "back": 0
+      },
+      {
+       "front": "Check yourself: What is a catalyst?",
+       "back": 0
+      },
+      {
+       "front": "Extra task: how will the equilibrium N₂ + 3H₂ ⇄ 2NH₃ shift when pressure is increased?",
+       "back": "It will shift to the right — toward the smaller gas volume."
+      }
+     ],
+     "materials": [
+      {
+       "title": "Chemical Reactions: Grade 11 materials",
+       "text": "Classification of reactions, rate of chemical reactions, catalysis, chemical equilibrium, Le Chatelier's principle, heat effect of reactions."
+      }
+     ]
+    },
+    {
+     "grade": 11,
+     "name": "Inorganic Substances and Their Properties (Review)",
+     "questions": [
+      {
+       "q": "Which oxide is called acidic?",
+       "options": [
+        "An oxide that forms an acid with water or reacts with bases",
+        "A metal oxide that reacts with acids",
+        "An oxide that does not react with water",
+        "An oxide that forms a base with water"
+       ],
+       "answer": 0,
+       "explanation": "Acidic oxides (e.g., CO₂, SO₃) form acids with water or react with bases.",
+       "difficulty": 1
+      },
+      {
+       "q": "What reaction is called a neutralization reaction?",
+       "options": [
+        "The interaction of an acid with a base to form a salt and water",
+        "The interaction of a metal with an acid",
+        "The interaction of two salts",
+        "The decomposition of a salt upon heating"
+       ],
+       "answer": 0,
+       "explanation": "Neutralization is the interaction of an acid and a base to form a salt and water (H⁺ + OH⁻ → H₂O).",
+       "difficulty": 1
+      },
+      {
+       "q": "Which metal reacts with dilute hydrochloric acid to release hydrogen?",
+       "options": [
+        "Zinc",
+        "Copper",
+        "Silver",
+        "Gold"
+       ],
+       "answer": 0,
+       "explanation": "Zinc is above hydrogen in the activity series, so it reacts with HCl: Zn + 2HCl → ZnCl₂ + H₂↑.",
+       "difficulty": 2
+      },
+      {
+       "q": "What is the formula of sulfuric acid?",
+       "options": [
+        "H₂SO₄",
+        "HCl",
+        "HNO₃",
+        "H₂CO₃"
+       ],
+       "answer": 0,
+       "explanation": "Sulfuric acid has the formula H₂SO₄.",
+       "difficulty": 1
+      }
+     ],
+     "cards": [
+      {
+       "front": "Key concept: Neutralization reaction",
+       "back": 0
+      },
+      {
+       "front": "Check yourself: Which metal reacts with dilute HCl to release hydrogen?",
+       "back": 0
+      },
+      {
+       "front": "Extra task: write the formula of sulfuric acid",
+       "back": "H₂SO₄."
+      }
+     ],
+     "materials": [
+      {
+       "title": "Inorganic Substances: Grade 11 materials",
+       "text": "Classification of inorganic substances, oxides, acids, bases, salts, their properties and interconversions."
+      }
+     ]
+    },
+    {
+     "grade": 11,
+     "name": "Organic Compounds: Hydrocarbons, Oxygen-Containing and Nitrogen-Containing Compounds (Review and Systematization)",
+     "questions": [
+      {
+       "q": "What is the general formula of alkanes?",
+       "options": [
+        "CₙH₂ₙ₊₂",
+        "CₙH₂ₙ",
+        "CₙH₂ₙ₋₂",
+        "CₙH₂ₙ₋₆"
+       ],
+       "answer": 0,
+       "explanation": "Alkanes are saturated hydrocarbons; their general formula is CₙH₂ₙ₊₂.",
+       "difficulty": 1
+      },
+      {
+       "q": "What functional group is characteristic of alcohols?",
+       "options": [
+        "–OH",
+        "–COOH",
+        "–CHO",
+        "–NH₂"
+       ],
+       "answer": 0,
+       "explanation": "Alcohols contain the hydroxyl group –OH.",
+       "difficulty": 1
+      },
+      {
+       "q": "Which substance belongs to carboxylic acids?",
+       "options": [
+        "CH₃COOH",
+        "CH₃OH",
+        "CH₃CHO",
+        "CH₃NH₂"
+       ],
+       "answer": 0,
+       "explanation": "CH₃COOH is ethanoic (acetic) acid; it contains the carboxyl group –COOH.",
+       "difficulty": 1
+      },
+      {
+       "q": "What reaction is characteristic of unsaturated hydrocarbons?",
+       "options": [
+        "Addition",
+        "Substitution",
+        "Complete oxidation without addition",
+        "Decomposition"
+       ],
+       "answer": 0,
+       "explanation": "Unsaturated hydrocarbons (alkenes, alkynes) are characterized by addition reactions (hydrogenation, halogenation, etc.).",
+       "difficulty": 2
+      }
+     ],
+     "cards": [
+      {
+       "front": "Key concept: General formula of alkanes",
+       "back": 0
+      },
+      {
+       "front": "Check yourself: What functional group is characteristic of alcohols?",
+       "back": 0
+      },
+      {
+       "front": "Extra task: name the substance CH₃COOH",
+       "back": "Ethanoic (acetic) acid."
+      }
+     ],
+     "materials": [
+      {
+       "title": "Organic Compounds: Grade 11 materials",
+       "text": "Hydrocarbons (alkanes, alkenes, alkynes, arenes), oxygen-containing (alcohols, aldehydes, acids) and nitrogen-containing (amines, amino acids) compounds."
+      }
+     ]
+    },
+    {
+     "grade": 11,
+     "name": "The Role of Chemistry in Society and Sustainable Development",
+     "questions": [
+      {
+       "q": "What is sustainable development?",
+       "options": [
+        "Development that meets the needs of the present without compromising the ability of future generations to meet their own needs",
+        "Rapid economic growth",
+        "Development of industry only",
+        "Use of renewable resources only"
+       ],
+       "answer": 0,
+       "explanation": "Sustainable development is development that meets the needs of present society without jeopardizing the opportunities of future generations.",
+       "difficulty": 1
+      },
+      {
+       "q": "Which environmental problem is associated with carbon dioxide emissions?",
+       "options": [
+        "The greenhouse effect",
+        "The ozone hole",
+        "Acid rain",
+        "Soil contamination with heavy metals"
+       ],
+       "answer": 0,
+       "explanation": "Excessive CO₂ emissions intensify the greenhouse effect and lead to global warming.",
+       "difficulty": 1
+      },
+      {
+       "q": "What is 'green chemistry'?",
+       "options": [
+        "A branch of chemistry that reduces the negative impact of chemical processes on the environment",
+        "The chemistry of plants",
+        "The study of organic fertilizers",
+        "The synthesis of inorganic substances only"
+       ],
+       "answer": 0,
+       "explanation": "'Green chemistry' is an approach to chemical processes that minimizes the formation of hazardous substances and reduces environmental impact.",
+       "difficulty": 2
+      },
+      {
+       "q": "Which resource is renewable?",
+       "options": [
+        "Solar energy",
+        "Petroleum",
+        "Natural gas",
+        "Coal"
+       ],
+       "answer": 0,
+       "explanation": "Solar energy is a renewable energy source, unlike fossil fuels.",
+       "difficulty": 1
+      }
+     ],
+     "cards": [
+      {
+       "front": "Key concept: Sustainable development",
+       "back": 0
+      },
+      {
+       "front": "Check yourself: Which environmental problem is associated with CO₂ emissions?",
+       "back": 0
+      },
+      {
+       "front": "Extra task: give an example of a renewable energy source",
+       "back": "Solar energy (also wind, hydropower)."
+      }
+     ],
+     "materials": [
+      {
+       "title": "Chemistry and Sustainable Development: Grade 11 materials",
+       "text": "The role of chemistry in industry, medicine, agriculture, environmental problems, and the principles of 'green chemistry'."
+      }
+     ]
+    },
+    {
+     "grade": 11,
+     "name": "Review and Systematization of Knowledge in Chemistry",
+     "questions": [
+      {
+       "q": "What is the formula of water?",
+       "options": [
+        "H₂O",
+        "H₂O₂",
+        "CO₂",
+        "HCl"
+       ],
+       "answer": 0,
+       "explanation": "Water has the formula H₂O.",
+       "difficulty": 1
+      },
+      {
+       "q": "What type of reaction is 2H₂ + O₂ → 2H₂O?",
+       "options": [
+        "Combination",
+        "Decomposition",
+        "Substitution",
+        "Exchange"
+       ],
+       "answer": 0,
+       "explanation": "This is a combination reaction: two substances form one.",
+       "difficulty": 1
+      },
+      {
+       "q": "What is a mole?",
+       "options": [
+        "The amount of substance containing 6.02·10²³ particles",
+        "A unit of mass",
+        "A unit of volume",
+        "A unit of pressure"
+       ],
+       "answer": 0,
+       "explanation": "A mole is the amount of substance containing as many particles as there are atoms in 12 g of carbon-12 (Avogadro's number ≈ 6.02·10²³).",
+       "difficulty": 2
+      },
+      {
+       "q": "What is the mass fraction of oxygen in water H₂O?",
+       "options": [
+        "≈ 89%",
+        "≈ 50%",
+        "≈ 11%",
+        "≈ 16%"
+       ],
+       "answer": 0,
+       "explanation": "M(H₂O) = 18 g/mol; w(O) = 16/18 ≈ 0.89, i.e., ≈ 89%.",
+       "difficulty": 2
+      }
+     ],
+     "cards": [
+      {
+       "front": "Key concept: Mole and Avogadro's number",
+       "back": 0
+      },
+      {
+       "front": "Check yourself: What type of reaction is 2H₂ + O₂ → 2H₂O?",
+       "back": 0
+      },
+      {
+       "front": "Extra task: calculate the mass fraction of oxygen in water",
+       "back": "w(O) = 16/18 ≈ 0.89 (≈ 89%)."
+      }
+     ],
+     "materials": [
+      {
+       "title": "Final Review: Grade 11 materials",
+       "text": "Systematization of knowledge on the periodic law, the structure of matter, chemical reactions, inorganic and organic compounds, and the role of chemistry in society."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
